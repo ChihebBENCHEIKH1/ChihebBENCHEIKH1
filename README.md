@@ -39,6 +39,8 @@ Personal open-source contributions. Status checked on **14 November 2026**.
 
 [FinRAG case study](https://www.chihebbencheikh.com/case-studies/finrag-retrieval-evaluation/) — How I compared BM25, dense and hybrid retrieval, and where recall dropped on held-out financial questions.
 
+[Backend & cloud case study](https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/) — How I moved file scanning to a worker and tested retries around the Pub/Sub handoff.
+
 Other work: [PulseBoard](https://github.com/ChihebBENCHEIKH1/PulseBoard), [DevSecOps boilerplate](https://github.com/ChihebBENCHEIKH1/DevSecOps-boilerplate), and [Swiftlet](https://github.com/ChihebBENCHEIKH1/swiftlet).
 
 ## Technical areas
