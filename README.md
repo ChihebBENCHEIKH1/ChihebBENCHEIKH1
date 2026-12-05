@@ -1,8 +1,8 @@
 # Chiheb Ben Cheikh
 
-**Founder of [BiancoToro Technologies](https://biancotoro.com/) · Software Architect**
+**Backend & Cloud Engineer · Founder of [BiancoToro Technologies](https://biancotoro.com/)**
 
-I work on product engineering, agentic AI workflows and cloud architecture. Through BiancoToro Technologies SUARL in Tunisia, I offer architecture and security reviews, product development and embedded engineering support.
+I build backend services, developer tools and applied AI systems. My work also spans cloud operations and application security. Through BiancoToro Technologies SUARL in Tunisia, I offer product engineering, architecture and security reviews, and embedded engineering support.
 
 [Portfolio](https://www.chihebbencheikh.com/) · [BiancoToro](https://biancotoro.com/) · [LinkedIn](https://www.linkedin.com/in/chiheb-ben-cheikh/) · [Discuss a project](https://biancotoro.com/#contact)
 
