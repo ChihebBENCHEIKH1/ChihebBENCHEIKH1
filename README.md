@@ -6,6 +6,10 @@ I build backend services, developer tools and applied AI systems. My work also s
 
 [Portfolio](https://www.chihebbencheikh.com/) · [BiancoToro](https://biancotoro.com/) · [LinkedIn](https://www.linkedin.com/in/chiheb-ben-cheikh/) · [Discuss a project](https://biancotoro.com/#contact)
 
+[Trace RabbitMQ routing keys with Graphify](https://www.chihebbencheikh.com/case-studies/graphify-rabbitmq-routing/)
+
+[FinRAG case study](https://www.chihebbencheikh.com/case-studies/finrag-retrieval-evaluation/) — How I compared BM25, dense and hybrid retrieval, and where recall dropped on held-out financial questions.
+
 ## Experience
 
 - **BiancoToro Technologies:** founder, with a focus on software architecture, product engineering, agentic AI and application security.
@@ -36,8 +40,6 @@ Personal open-source contributions. Status checked on **14 November 2026**.
 | [FlowForge](https://github.com/ChihebBENCHEIKH1/FlowForge) | A visual workflow builder with queue-backed execution and webhook/cron triggers. | Laravel, Vue, Redis, PostgreSQL |
 | [Sentinel-Remediator](https://github.com/ChihebBENCHEIKH1/Sentinel-Remediator) | An agent project exploring vulnerability remediation and Docker build verification. | Go, Next.js, LLM agents, Docker |
 | [RAG + LoRA assistant](https://github.com/ChihebBENCHEIKH1/rag-lora-sre-assistant) | Local-model fine-tuning and retrieval over SRE runbooks. | Python, Qwen, PEFT, ChromaDB |
-
-[FinRAG case study](https://www.chihebbencheikh.com/case-studies/finrag-retrieval-evaluation/) — How I compared BM25, dense and hybrid retrieval, and where recall dropped on held-out financial questions.
 
 [Backend & cloud case study](https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/) — How I moved file scanning to a worker and tested retries around the Pub/Sub handoff.
 
