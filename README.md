@@ -1,21 +1,24 @@
 # Chiheb Ben Cheikh
 
-I build backend and cloud systems, applied AI workflows, and Android mobile apps.
-I also take on Shopify and WordPress projects through [BiancoToro](https://biancotoro.com/).
+I build applied AI workflows, backend services, and cloud infrastructure.
+My work also covers Android mobile apps, Shopify storefronts, and WordPress projects through [BiancoToro](https://biancotoro.com/).
 
 Based in Tunisia, I work remotely.
 
 [Discuss a project](https://biancotoro.com/contact) · [LinkedIn](https://www.linkedin.com/in/chiheb-ben-cheikh/) · [Portfolio](https://www.chihebbencheikh.com/)
 
-## Applied AI and developer tools
+## Applied AI
 
-- **FinRAG.** Compare BM25, dense, and hybrid retrieval on SEC filings. Run a cited hit and a failed table lookup locally without an API key. [Walkthrough](https://github.com/ChihebBENCHEIKH1/Finrag#run-a-bm25-hit-and-miss) · [Evaluation](https://www.chihebbencheikh.com/case-studies/finrag-retrieval-evaluation/)
+- **FinRAG.** I evaluated retrieval-augmented generation (RAG) on SEC filings. Run a cited hit and a failed table lookup locally without an API key. [Walkthrough](https://github.com/ChihebBENCHEIKH1/Finrag#run-a-bm25-hit-and-miss) · [Evaluation](https://www.chihebbencheikh.com/case-studies/finrag-retrieval-evaluation/)
 - **AI automation.** At BiancoToro, we tested whether a model could route project enquiries and checked its decisions against our inbox rules. [Inputs, outputs, and results](https://biancotoro.com/insights/first-ai-workflow)
+
+## Cloud engineering
+
+- **FastAPI on Google Cloud.** I built a Terraform reference for Google Kubernetes Engine. The local lab breaks a readiness probe, keeps one replica available, and verifies recovery after rollback. [Rollback lab](https://github.com/ChihebBENCHEIKH1/DevSecOps-boilerplate#reproduce-a-rollout-failure-and-rollback) · [Passing GitHub Actions run](https://github.com/ChihebBENCHEIKH1/DevSecOps-boilerplate/actions/runs/50054661182)
 - **Graphify CLI.** Follow a RabbitMQ routing key from its Kotlin publisher to its consumer. The two-service demo reports source locations and works without a broker. [Source and quickstart](https://github.com/ChihebBENCHEIKH1/graphify#trace-a-rabbitmq-event-in-two-example-services) · [Demo](https://www.chihebbencheikh.com/case-studies/graphify-rabbitmq-routing/)
 
-## Cloud and mobile engineering
+## Mobile development
 
-- **FastAPI on GKE.** Read the Terraform reference and run a local Kubernetes failure and rollback. The lab verifies that one replica stays available and the rollback restores `/health`. [Rollback lab](https://github.com/ChihebBENCHEIKH1/DevSecOps-boilerplate#reproduce-a-rollout-failure-and-rollback)
 - **Mobile and Android.** I worked on an Android app at Offmon. In a separate mobile upload flow, I moved file scans to a worker using a transactional outbox. [Android experience](https://www.chihebbencheikh.com/#About) · [Upload case study](https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/)
 
 ## Shopify and WordPress
