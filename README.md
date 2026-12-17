@@ -1,20 +1,27 @@
 # Chiheb Ben Cheikh
 
-I build backend services, cloud infrastructure, and developer tools for SaaS teams.
+I build backend and cloud systems, applied AI workflows, and Android mobile apps.
+I also take on Shopify and WordPress projects through [BiancoToro](https://biancotoro.com/).
 
-Based in Tunisia, I work remotely through [BiancoToro](https://biancotoro.com/).
+Based in Tunisia, I work remotely.
 
 [Discuss a project](https://biancotoro.com/contact) · [LinkedIn](https://www.linkedin.com/in/chiheb-ben-cheikh/) · [Portfolio](https://www.chihebbencheikh.com/)
 
-## Projects you can run
+## Applied AI and developer tools
 
-- **Graphify CLI.** Follow a RabbitMQ routing key from its Kotlin publisher to its consumer. The two-service demo reports source locations and works without a broker. [Source and quickstart](https://github.com/ChihebBENCHEIKH1/graphify#trace-a-rabbitmq-event-in-two-example-services) · [Demo](https://www.chihebbencheikh.com/case-studies/graphify-rabbitmq-routing/)
 - **FinRAG.** Compare BM25, dense, and hybrid retrieval on SEC filings. Run a cited hit and a failed table lookup locally without an API key. [Walkthrough](https://github.com/ChihebBENCHEIKH1/Finrag#run-a-bm25-hit-and-miss) · [Evaluation](https://www.chihebbencheikh.com/case-studies/finrag-retrieval-evaluation/)
+- **AI automation.** At BiancoToro, we tested whether a model could route project enquiries and checked its decisions against our inbox rules. [Inputs, outputs, and results](https://biancotoro.com/insights/first-ai-workflow)
+- **Graphify CLI.** Follow a RabbitMQ routing key from its Kotlin publisher to its consumer. The two-service demo reports source locations and works without a broker. [Source and quickstart](https://github.com/ChihebBENCHEIKH1/graphify#trace-a-rabbitmq-event-in-two-example-services) · [Demo](https://www.chihebbencheikh.com/case-studies/graphify-rabbitmq-routing/)
+
+## Cloud and mobile engineering
+
 - **FastAPI on GKE.** Read the Terraform reference and run a local Kubernetes failure and rollback. The lab verifies that one replica stays available and the rollback restores `/health`. [Rollback lab](https://github.com/ChihebBENCHEIKH1/DevSecOps-boilerplate#reproduce-a-rollout-failure-and-rollback)
+- **Mobile and Android.** I worked on an Android app at Offmon. In a separate mobile upload flow, I moved file scans to a worker using a transactional outbox. [Android experience](https://www.chihebbencheikh.com/#About) · [Upload case study](https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/)
 
-## Backend reliability
+## Shopify and WordPress
 
-I moved file scanning out of the upload request and into a background worker. The case study covers repeat confirmations, the transactional outbox, and failed Google Cloud Pub/Sub publishes. [Upload confirmation case study](https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/)
+- **Shopify.** I take on freelance Shopify development. I built HALDEN, a demo storefront on Dawn with custom Liquid sections and product metafields. [Shopify experience](https://www.chihebbencheikh.com/#About)
+- **WordPress.** I’m available for WordPress website builds and improvements through BiancoToro. [Discuss a WordPress project](https://biancotoro.com/contact)
 
 ## Merged open-source fixes
 
