@@ -15,7 +15,7 @@ My fixes are in [Hugging Face Hub](https://github.com/huggingface/huggingface_hu
 
 [![A simulated drone with eight motors between tall buildings. One motor has stopped, and the drone is on its way to a landing site.](sky-route-sim.jpg)](https://chihebbencheikh1.github.io/sky-route-sim/)
 
-[Video](https://chihebbencheikh1.github.io/sky-route-sim/#video) · [Design](https://github.com/ChihebBENCHEIKH1/sky-route-sim/blob/main/DESIGN.md) · [Why eight motors](https://github.com/ChihebBENCHEIKH1/sky-route-sim/blob/main/DESIGN.md#the-number-that-decides) · [How the CAD model proved the first flights wrong](https://github.com/ChihebBENCHEIKH1/sky-route-sim/blob/main/DESIGN.md#the-drone-part-by-part)
+[Video](https://chihebbencheikh1.github.io/sky-route-sim/#video) · [Design](https://github.com/ChihebBENCHEIKH1/sky-route-sim/blob/main/DESIGN.md) · [Why eight motors](https://github.com/ChihebBENCHEIKH1/sky-route-sim/blob/main/DESIGN.md#the-number-that-decides) · [The crash that the CAD model exposed](https://github.com/ChihebBENCHEIKH1/sky-route-sim/blob/main/DESIGN.md#the-drone-part-by-part)
 
 ## Skimmer Fleet
 
